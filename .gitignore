@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+raw-images-to-detect/
+detected-images-having-face/
+.env
